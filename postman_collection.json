@@ -1,0 +1,32 @@
+{
+  "info": {
+    "name": "mi-tienda-online",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Crear Cliente",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"nombre\":\"Juan\",\"email\":\"juan@example.com\",\"direccion\":{\"calle\":\"Calle 1\",\"ciudad\":\"Bogota\",\"pais\":\"Colombia\",\"zip\":\"111111\"}}"
+        },
+        "url": "http://localhost:8080/api/clientes"
+      }
+    },
+    {
+      "name": "Crear Producto",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"nombre\":\"Teclado\",\"precio\":45.00,\"stock\":50}"
+        },
+        "url": "http://localhost:8080/api/productos"
+      }
+    }
+  ]
+}
